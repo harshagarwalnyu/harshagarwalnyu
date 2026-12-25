@@ -20,9 +20,9 @@ Previously: Member of Technical Staff at VaultIQ (video-to-text VLM pipeline), S
 | [Thermal Commons](https://github.com/harshagarwalnyu/Data-Center-Heat-Reuse) · [live app](https://harshagarwalnyu.github.io/Data-Center-Heat-Reuse/) | 8,760-hour Python heat-recovery model + Next.js/MapLibre siting app for data-center waste heat. 3rd place, BAC x iMasons Hackathon. |
 | [Agora](https://github.com/harshagarwalnyu/HackNYU-Agora) | Voice-first Socratic tutor: LangGraph state machine, Whisper STT, Qdrant RAG. Best First Time Hack + Best Use of Vultr at HackNYU. |
 | [Hinglish NER](https://github.com/harshagarwalnyu/Hinglish-Ner-Empirical-Study) | Fine-tuned XLM-R / mBERT on 18k+ code-mixed examples vs. zero-shot LLMs (LLaMA 3.1 8B, GPT-4o). |
-| [nexus.ai](https://github.com/harshagarwalnyu/nexus.ai) | Multi-agent bull / bear / judge debate for investment research over a Monte Carlo engine and DuckDB. |
-| [Glass-Box Connect 4](https://github.com/harshagarwalnyu/Bac-kaggle-project) | NumPy MLP policy + bitboard alpha-beta solver, graded against perfect-play labels. |
-| [Rainbow DQN from scratch](https://github.com/harshagarwalnyu/cartpole-rainbow-dqn) | Rainbow-style Deep Q-Network on CartPole in pure NumPy, no PyTorch. |
+| [Nexus-AI](https://github.com/harshagarwalnyu/Nexus-AI) | Multi-agent bull / bear / judge debate for investment research over a Monte Carlo engine and DuckDB. |
+| [Glass-Box Connect 4](https://github.com/harshagarwalnyu/Connect-4-Glass-Box) | NumPy MLP policy + bitboard alpha-beta solver, graded against perfect-play labels. |
+| [Rainbow DQN from scratch](https://github.com/harshagarwalnyu/Cartpole-Rainbow-DQN) | Rainbow-style Deep Q-Network on CartPole in pure NumPy, no PyTorch. |
 
 ### Open source
 

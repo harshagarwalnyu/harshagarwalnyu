@@ -21,7 +21,8 @@ Previously: Member of Technical Staff at VaultIQ (video-to-text VLM pipeline), S
 | [Agora](https://github.com/harshagarwalnyu/HackNYU-Agora) | Voice-first Socratic tutor: LangGraph state machine, Whisper STT, Qdrant RAG. Best First Time Hack + Best Use of Vultr at HackNYU. |
 | [Hinglish NER](https://github.com/harshagarwalnyu/Hinglish-Ner-Empirical-Study) | Fine-tuned XLM-R / mBERT on 18k+ code-mixed examples vs. zero-shot LLMs (LLaMA 3.1 8B, GPT-4o). |
 | [Nexus-AI](https://github.com/harshagarwalnyu/Nexus-AI) | Multi-agent bull / bear / judge debate for investment research over a Monte Carlo engine and DuckDB. |
-| [Glass-Box Connect 4](https://github.com/harshagarwalnyu/Connect-4-Glass-Box) | NumPy MLP policy + bitboard alpha-beta solver, graded against perfect-play labels. |
+| [Glass-Box Connect 4](https://github.com/harshagarwalnyu/Connect-4-Glass-Box) · [play it](https://harshagarwalnyu.github.io/Connect-4-Glass-Box/) | NumPy MLP policy + bitboard alpha-beta solver, graded against perfect-play labels. The Python engine runs in your browser. |
+| [Dial Delegate](https://github.com/harshagarwalnyu/Dial-Delegate) · [demo](https://harshagarwalnyu.github.io/Dial-Delegate/) | Rails 8 app that hands customer service calls to an agent, with live transcripts and automatic follow-ups. Calls are simulated. Five-person team project. |
 | [Rainbow DQN from scratch](https://github.com/harshagarwalnyu/Cartpole-Rainbow-DQN) | Rainbow-style Deep Q-Network on CartPole in pure NumPy, no PyTorch. |
 
 ### Open source

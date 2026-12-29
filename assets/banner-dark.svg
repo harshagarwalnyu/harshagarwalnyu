@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="t d">
+  <title id="t">Harsh Agarwal</title>
+  <desc id="d">I build AI that must prove it is correct. Agents, RAG, evals, VLMs, GPU systems.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .name  { font: 700 84px "Segoe UI", Arial, Helvetica, sans-serif; fill: #e6edf3; }
+    .hook  { font: 500 36px "Segoe UI", Arial, Helvetica, sans-serif; fill: #c9d1d9; }
+    .focus { font: 600 34px "Segoe UI", Arial, Helvetica, sans-serif; fill: url(#g); }
+    .dot   { transform-box: fill-box; transform-origin: center; fill: #2dd4bf; }
+    .ring  { transform-box: fill-box; transform-origin: center; fill: none; stroke: #2dd4bf; stroke-width: 3; }
+    @media (prefers-reduced-motion: no-preference) {
+      .ring { animation: ping 2.8s ease-out infinite; }
+      @keyframes ping {
+        0%   { transform: scale(0.8); opacity: 0.9; }
+        100% { transform: scale(2.4); opacity: 0; }
+      }
+    }
+  </style>
+  <rect width="900" height="260" rx="18" fill="#0d1117"/>
+  <circle class="ring" cx="846" cy="56" r="12"/>
+  <circle class="dot" cx="846" cy="56" r="10"/>
+  <text x="56" y="112" class="name">Harsh Agarwal</text>
+  <text x="56" y="166" class="hook">I build AI that must prove it is correct.</text>
+  <text x="56" y="218" class="focus">Agents · RAG · Evals · VLMs · GPU systems</text>
+</svg>

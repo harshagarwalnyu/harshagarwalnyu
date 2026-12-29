@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Connect 4 board with a solver and a neural net, each giving a verdict on every move">
+  <style>
+    .t { font: 700 40px "Segoe UI", Arial, Helvetica, sans-serif; fill: #e6edf3; }
+    .s { font: 500 22px "Segoe UI", Arial, Helvetica, sans-serif; fill: #8b949e; }
+    .k { font: 700 22px "Segoe UI", Arial, Helvetica, sans-serif; }
+    .n { font: 600 18px "Segoe UI", Arial, Helvetica, sans-serif; fill: #c9d1d9; }
+  </style>
+  <rect width="640" height="360" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <text x="40" y="70" class="t">Connect 4, glass box</text>
+  <text x="40" y="106" class="s">Two brains give an opinion on every move</text>
+  <rect x="40" y="140" width="300" height="190" rx="12" fill="#1f6feb"/>
+    <circle cx="72" cy="172" r="14" fill="#f85149"/><circle cx="112" cy="172" r="14" fill="#e3b341"/><circle cx="152" cy="172" r="14" fill="#f85149"/><circle cx="192" cy="172" r="14" fill="#e3b341"/><circle cx="232" cy="172" r="14" fill="#f85149"/><circle cx="272" cy="172" r="14" fill="#e3b341"/>
+  <circle cx="72" cy="212" r="14" fill="#0d1117"/><circle cx="112" cy="212" r="14" fill="#f85149"/><circle cx="152" cy="212" r="14" fill="#e3b341"/><circle cx="192" cy="212" r="14" fill="#f85149"/><circle cx="232" cy="212" r="14" fill="#0d1117"/><circle cx="272" cy="212" r="14" fill="#e3b341"/>
+  <circle cx="72" cy="252" r="14" fill="#0d1117"/><circle cx="112" cy="252" r="14" fill="#0d1117"/><circle cx="152" cy="252" r="14" fill="#e3b341"/><circle cx="192" cy="252" r="14" fill="#0d1117"/><circle cx="232" cy="252" r="14" fill="#0d1117"/><circle cx="272" cy="252" r="14" fill="#f85149"/>
+  <rect x="368" y="140" width="240" height="86" rx="12" fill="#161b22" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="384" y="170" class="k" fill="#2dd4bf">Solver</text>
+  <text x="384" y="200" class="n">Alpha-beta search</text><text x="384" y="220" class="n">sometimes returns a proof</text>
+  <rect x="368" y="244" width="240" height="86" rx="12" fill="#161b22" stroke="#a78bfa" stroke-width="2"/>
+  <text x="384" y="274" class="k" fill="#a78bfa">NumPy MLP</text>
+  <text x="384" y="294" class="n">learned opinion</text><text x="384" y="314" class="n">graded against truth</text>
+</svg>

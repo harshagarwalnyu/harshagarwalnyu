@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Hinglish NER: fine-tuned XLM-R and mBERT compared with zero-shot GPT-4o and LLaMA models on 18,330 examples">
+  <style>
+    .t { font: 700 40px "Segoe UI", Arial, Helvetica, sans-serif; fill: #e6edf3; }
+    .s { font: 500 22px "Segoe UI", Arial, Helvetica, sans-serif; fill: #8b949e; }
+    .k { font: 700 22px "Segoe UI", Arial, Helvetica, sans-serif; }
+    .n { font: 600 21px "Segoe UI", Arial, Helvetica, sans-serif; fill: #c9d1d9; }
+  </style>
+  <rect width="640" height="360" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <text x="40" y="70" class="t">Hinglish NER</text>
+  <text x="40" y="106" class="s">Fine-tuning vs zero-shot LLMs on code-mixed text</text>
+  <rect x="40" y="140" width="270" height="160" rx="12" fill="#161b22" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="60" y="180" class="k" fill="#2dd4bf">Fine-tuned</text>
+  <text x="60" y="216" class="n">XLM-RoBERTa</text>
+  <text x="60" y="248" class="n">mBERT</text>
+  <rect x="330" y="140" width="270" height="160" rx="12" fill="#161b22" stroke="#a78bfa" stroke-width="2"/>
+  <text x="350" y="180" class="k" fill="#a78bfa">Zero-shot</text>
+  <text x="350" y="216" class="n">GPT-4o</text>
+  <text x="350" y="248" class="n">LLaMA 3.3 70B</text>
+  <text x="350" y="280" class="n">LLaMA 3.1 8B</text>
+  <text x="40" y="332" class="s">18,330 examples, 8 entity types, per-entity error analysis</text>
+</svg>

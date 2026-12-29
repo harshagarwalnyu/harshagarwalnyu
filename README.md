@@ -36,7 +36,7 @@ An 8,760-hour heat model and a map app. The campus option has a levelized cost o
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/harshagarwalnyu/HackNYU-Agora"><img src="assets/card-agora.svg" alt="Agora voice tutor flow diagram" width="100%"></a>
+<a href="https://github.com/harshagarwalnyu/HackNYU-Agora"><img src="assets/shot-agora.png" alt="Agora web app home screen: blackboard, conversation and status" width="100%"></a>
 
 **[Agora](https://github.com/harshagarwalnyu/HackNYU-Agora)**, HackNYU Best First Time Hack and Best Use of Vultr.
 A voice tutor that asks questions before it answers. It uses a LangGraph router and Qdrant RAG over your notes.
@@ -50,7 +50,7 @@ A voice tutor that asks questions before it answers. It uses a LangGraph router 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/harshagarwalnyu/Connect-4-Glass-Box"><img src="assets/card-connect4.svg" alt="Connect 4 glass-box diagram: solver and neural net" width="100%"></a>
+<a href="https://github.com/harshagarwalnyu/Connect-4-Glass-Box"><img src="assets/shot-connect4.png" alt="Connect 4 analysis panel in the middle of a game: board, eval bar and engine lines" width="100%"></a>
 
 **[Connect 4, glass box](https://github.com/harshagarwalnyu/Connect-4-Glass-Box)**
 A playable Connect 4 bot. A bitboard solver and a NumPy neural net each give a verdict on every move. The verdicts are graded against perfect-play labels.

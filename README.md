@@ -36,7 +36,7 @@ An 8,760-hour heat model and a map app. The campus option has a levelized cost o
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/harshagarwalnyu/HackNYU-Agora"><img src="assets/shot-agora.png" alt="Agora web app home screen: blackboard, conversation and status" width="100%"></a>
+<a href="https://github.com/harshagarwalnyu/HackNYU-Agora"><img src="assets/card-agora.svg" alt="Agora voice tutor flow diagram" width="100%"></a>
 
 **[Agora](https://github.com/harshagarwalnyu/HackNYU-Agora)**, HackNYU Best First Time Hack and Best Use of Vultr.
 A voice tutor that asks questions before it answers. It uses a LangGraph router and Qdrant RAG over your notes.

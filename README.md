@@ -15,7 +15,7 @@ Looking for full-time AI/ML, forward deployed, and software engineering roles.
 
 - **ML Engineer, Cato Digital.** I install and tune NVIDIA GPU systems for data centers.
 - **Researcher, NYU Self-Drive (AI4CE Lab).** I write camera-based navigation software for the Earth Rover Challenge.
-- **PM, NYU Stern BAC.** I lead four engineers on VibeScent, a fragrance recommender.
+- **PM, NYU Stern BAC.** I lead four engineers. We built Montage, an app that turns photos and clips into a short video cut to music.
 - **PM, Google Developer Group at NYU.** I lead the team that builds AI Companion, a study assistant for Chrome.
 
 ### Featured
